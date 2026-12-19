@@ -1,0 +1,36 @@
+cat > .gitignore << 'EOF'
+# Python environment
+.venv/
+siva_env/
+__pycache__/
+*.py[cod]
+
+# Personal data
+siva_personal_dataset.json
+siva_personal_dataset_v2.json
+
+# Trained model files
+*.pth
+
+# Tokenizer and vocabulary
+siva_word_tokenizer.json
+siva_word_tokenizer_v2.json
+siva_word_vocabulary.json
+siva_word_vocabulary_v2.json
+
+# Local configuration and training details
+training_info.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Editor files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+EOF

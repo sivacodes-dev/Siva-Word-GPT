@@ -1,0 +1,10 @@
+{
+    "vocab_size": 181,
+    "embedding_dim": 128,
+    "num_heads": 4,
+    "num_layers": 4,
+    "block_size": 64,
+    "parameters": 846517,
+    "dataset_records": 58,
+    "pretrained_weights": false
+}
